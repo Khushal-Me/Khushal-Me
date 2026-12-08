@@ -1,10 +1,6 @@
-<div align="center">
-
-# Hello, I'm Khushal Mehta! 👋
+# Software Engineer,AI
 
 <br>
- 
-Software Engineer surrounded by AI. Based in Toronto, Canada 🇨🇦!
 
 [https://www.khushalmehta.vercel.app/](https://www.khushalmehta.vercel.app/)
 <br>
@@ -15,5 +11,5 @@ Software Engineer surrounded by AI. Based in Toronto, Canada 🇨🇦!
 </div>
  
 
-## 📫 Let's Connect
-Feel free to contact me on [LinkedIn](https://www.linkedin.com/in/khushal-mehta/) for collaborations or just to chat about tech, AI, or gaming!
+## Let's Connect
+[LinkedIn](https://www.linkedin.com/in/khushal-mehta/)
