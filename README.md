@@ -2,7 +2,7 @@
 
 <br>
 
-https://khushalmehta.vercel.app/
+https://khushalmehta.com/
 <br>
 <br>
  
